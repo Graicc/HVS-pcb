@@ -1,0 +1,4 @@
+- [ ] check that the esp32 footprint is good
+- [ ] VBUS/VBAT protection
+- [ ] swap neo-m8p for neo-f9p (same pinout in the ways I'm using)
+- [ ] GPS: ESD protection diode on RF 
