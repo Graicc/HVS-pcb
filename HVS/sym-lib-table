@@ -1,0 +1,13 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "HPRC_Sensors")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/symbols/sensors.kicad_sym")(options "")(descr ""))
+  (lib (name "HPRC_Connectors")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/symbols/connectors.kicad_sym")(options "")(descr ""))
+  (lib (name "HPRC_Logic_ICs")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/symbols/logic_ics.kicad_sym")(options "")(descr ""))
+  (lib (name "HPRC_Regulators")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/symbols/regulators.kicad_sym")(options "")(descr ""))
+  (lib (name "W25N04KVZEIR")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/symbols/W25N04KVZEIR.kicad_sym")(options "")(descr ""))
+  (lib (name "BHSD-2032-PC")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/symbols/BHSD-2032-PC.kicad_sym")(options "")(descr ""))
+  (lib (name "MX25R3235FM1IL0")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/symbols/MX25R3235FM1IL0.kicad_sym")(options "")(descr ""))
+  (lib (name "HPRC_Storage")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/symbols/storage.kicad_sym")(options "")(descr ""))
+  (lib (name "HPRC_Modules")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/symbols/modules.kicad_sym")(options "")(descr ""))
+  (lib (name "HPRC_Transistors")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/symbols/transistors.kicad_sym")(options "")(descr ""))
+)

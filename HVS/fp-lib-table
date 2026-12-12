@@ -1,0 +1,11 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "HPRC_Connectors")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/footprints/connectors.pretty")(options "")(descr ""))
+  (lib (name "HPRC_Sensors")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/footprints/sensors.pretty")(options "")(descr ""))
+  (lib (name "HPRC_Storage")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/footprints/storage.pretty")(options "")(descr ""))
+  (lib (name "HPRC_Logic")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/footprints/logic.pretty")(options "")(descr ""))
+  (lib (name "HPRC_Graphics")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/footprints/graphics.pretty")(options "")(descr ""))
+  (lib (name "HPRC_Modules")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/footprints/modules.pretty")(options "")(descr ""))
+  (lib (name "HPRC_Transistors")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/footprints/transistors.pretty")(options "")(descr ""))
+  (lib (name "HPRC_Regulators")(type "KiCad")(uri "${KIPRJMOD}/../HPRC-KiCad-Library/footprints/regulators.pretty")(options "")(descr ""))
+)
