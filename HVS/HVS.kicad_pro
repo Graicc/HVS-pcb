@@ -615,12 +615,24 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -665,7 +677,7 @@
         "uuid": "10e53bec-6dd1-463c-9e45-500dd0546281"
       }
     ],
-    "used_designators": "#PWR1-26,C1-6,H1-3,J1-7,R1-3,SW1,TP1,U1-3",
+    "used_designators": "#FLG1-4,#PWR1-57,C1-12,D1-6,H1-3,J1-7,JP1,L1,Q1,R1-14,SW1,TP1,U1-7",
     "variants": []
   },
   "sheets": [

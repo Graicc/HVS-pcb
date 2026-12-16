@@ -1,4 +1,9 @@
 - [ ] check that the esp32 footprint is good
 - [ ] VBUS/VBAT protection
-- [ ] swap neo-m8p for neo-f9p (same pinout in the ways I'm using)
+- [x] swap neo-m8p for neo-f9p (same pinout in the ways I'm using)
 - [ ] GPS: ESD protection diode on RF 
+- [x] LEDs: level shifter
+- [x] imu interrupt pin on mcu
+- [x] pwm pin for the edf
+- [x] voltage regulator L C values after webench is back up
+- [ ] SPI: series resistors?

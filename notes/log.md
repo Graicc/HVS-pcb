@@ -1,3 +1,9 @@
 # Log
 
+2026-12-15: locked in today. Setup new buck converter, added level shifter, updated gps schematic, added bmp, added pyro circuit. I think the only things left now are buzzer and flash chip. I think I can golf it to 30x50mm.
+
+2026-12-13: Got power circuitry mostly working. still need to size the inductor and capacitor. Had to make a custom symbol for the ideal diode, but it wasn't bad. The kicad docs on pin stacking don't tell you how to do the modern way. I want to get the ematch circuit done tomorrow. Then I "just" need to source level shifter, flash, and baro.
+
+2026-12-11: Looked into pyro circuits a bunch. Finally understand how the easymini does it. I think I can skip the whole comparator circuit tbh, but maybe I'm just risking a brownout idk. Also imported the HPRC kicad library, added the ICM45686, planned the rest of the pinout, and selected some leds. I've got all free GPIOs used. I really need to find a power supply
+
 2026-12-10: Started working on the layout. Got the ESP32-S3 in there, added servos, usb, got GPS mostly set up. Got a lot more done than I thought I would. The GPS really doesn't require anything.
