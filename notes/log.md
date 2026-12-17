@@ -1,5 +1,7 @@
 # Log
 
+2026-12-16: Got the buzzer and flash in. Cleaned up the schematic. No more ERC issues (apart from me adding labels to the sensor schematics). Gonna have claude take a look at it as a design review, then send it to will and r/rocketry discord to look over.
+
 2026-12-15: locked in today. Setup new buck converter, added level shifter, updated gps schematic, added bmp, added pyro circuit. I think the only things left now are buzzer and flash chip. I think I can golf it to 30x50mm.
 
 2026-12-13: Got power circuitry mostly working. still need to size the inductor and capacitor. Had to make a custom symbol for the ideal diode, but it wasn't bad. The kicad docs on pin stacking don't tell you how to do the modern way. I want to get the ematch circuit done tomorrow. Then I "just" need to source level shifter, flash, and baro.
