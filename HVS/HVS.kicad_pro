@@ -677,13 +677,17 @@
         "uuid": "10e53bec-6dd1-463c-9e45-500dd0546281"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR1-65,BZ1,C1-17,D1-6,H1-3,J1-7,JP1,L1-2,Q1,R1-25,SW1-2,TP1,U1-8",
+    "used_designators": "#FLG1-4,#PWR1-98,BZ1,C1-28,D1-6,H1-3,J1-7,JP1-2,L1-3,Q1,R1-41,SW1-2,TP1,U1-10",
     "variants": []
   },
   "sheets": [
     [
       "10e53bec-6dd1-463c-9e45-500dd0546281",
       "HVS"
+    ],
+    [
+      "539db58a-cbba-4436-883b-a413997a0678",
+      "Power"
     ]
   ],
   "text_variables": {},

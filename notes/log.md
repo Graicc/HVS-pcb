@@ -1,5 +1,7 @@
 # Log
 
+2026-12-18: Realized I needed 1s-2s lipo support for the solid rocket version. Had to redo all of the power circuitry. Got it mostly done. Need to figure out 5v for servos on the solid rocket version.
+
 2026-12-16: Got the buzzer and flash in. Cleaned up the schematic. No more ERC issues (apart from me adding labels to the sensor schematics). Gonna have claude take a look at it as a design review, then send it to will and r/rocketry discord to look over.
 
 2026-12-15: locked in today. Setup new buck converter, added level shifter, updated gps schematic, added bmp, added pyro circuit. I think the only things left now are buzzer and flash chip. I think I can golf it to 30x50mm.
