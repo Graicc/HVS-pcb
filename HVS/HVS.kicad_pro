@@ -146,22 +146,22 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.1,
-        "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.2,
+        "min_clearance": 0.127,
+        "min_connection": 0.127,
+        "min_copper_edge_clearance": 0.381,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.2,
-        "min_hole_to_hole": 0.2,
-        "min_microvia_diameter": 0.2,
-        "min_microvia_drill": 0.1,
+        "min_hole_clearance": 0.127,
+        "min_hole_to_hole": 0.127,
+        "min_microvia_diameter": 0.4572,
+        "min_microvia_drill": 0.254,
         "min_resolved_spokes": 1,
         "min_silk_clearance": 0.153,
         "min_text_height": 1.0,
-        "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.1,
-        "min_via_annular_width": 0.0,
-        "min_via_diameter": 0.45,
+        "min_text_thickness": 0.127,
+        "min_through_hole_diameter": 0.254,
+        "min_track_width": 0.127,
+        "min_via_annular_width": 0.1016,
+        "min_via_diameter": 0.4572,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -213,7 +213,8 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.3
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -512,7 +513,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.1,
+        "clearance": 0.127,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -528,36 +529,6 @@
         "via_diameter": 0.5,
         "via_drill": 0.3,
         "wire_width": 6
-      },
-      {
-        "clearance": 0.1,
-        "diff_pair_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "Bigger",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
-        "tuning_profile": "",
-        "via_diameter": 0.5,
-        "via_drill": 0.3
-      },
-      {
-        "clearance": 0.2,
-        "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.16,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "Diff",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.16,
-        "tuning_profile": "",
-        "via_diameter": 0.5,
-        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -565,56 +536,7 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": [
-      {
-        "netclass": "Bigger",
-        "pattern": "VBUS"
-      },
-      {
-        "netclass": "Bigger",
-        "pattern": "3.3V"
-      },
-      {
-        "netclass": "Bigger",
-        "pattern": "GND"
-      },
-      {
-        "netclass": "Bigger",
-        "pattern": "VBAT"
-      },
-      {
-        "netclass": "Bigger",
-        "pattern": "/VSENS_IN"
-      },
-      {
-        "netclass": "Bigger",
-        "pattern": "/VSENS_OUT"
-      },
-      {
-        "netclass": "Bigger",
-        "pattern": "+3.3V"
-      },
-      {
-        "netclass": "Bigger",
-        "pattern": "/MAG_INT"
-      },
-      {
-        "netclass": "Diff",
-        "pattern": "/USB_D-"
-      },
-      {
-        "netclass": "Diff",
-        "pattern": "/USB_D+"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "*"
-      },
-      {
-        "netclass": "Default",
-        "pattern": ""
-      }
-    ]
+    "netclass_patterns": []
   },
   "pcbnew": {
     "last_paths": {
