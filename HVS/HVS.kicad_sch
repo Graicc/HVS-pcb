@@ -9880,7 +9880,7 @@
 		)
 		(uuid "0ed38dbd-c776-4e68-ad49-e3bb92a30928")
 	)
-	(label "Servo_2_3V3"
+	(label "Servo_3_3V3"
 		(at 74.93 62.23 0)
 		(effects
 			(font
@@ -10170,7 +10170,7 @@
 		)
 		(uuid "7d91ba80-d63f-4f73-8fd5-33962f6203ed")
 	)
-	(label "Servo_1_3V3"
+	(label "Servo_4_3V3"
 		(at 74.93 59.69 0)
 		(effects
 			(font
@@ -10270,7 +10270,7 @@
 		)
 		(uuid "9f48ee3b-6a97-4c81-9056-8bb5b5d74cd3")
 	)
-	(label "Servo_4_3V3"
+	(label "Servo_1_3V3"
 		(at 74.93 67.31 0)
 		(effects
 			(font
@@ -10430,7 +10430,7 @@
 		)
 		(uuid "dd8a84aa-8d2e-4d81-b8a7-7dcfd287b4e9")
 	)
-	(label "Servo_3_3V3"
+	(label "Servo_2_3V3"
 		(at 74.93 64.77 0)
 		(effects
 			(font
