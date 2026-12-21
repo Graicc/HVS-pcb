@@ -974,7 +974,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "15686a26-387d-41c1-9f2b-203aa7cd8cf6")
-		(at 89.891916 82.491991 -90)
+		(at 90.166276 82.520226 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C14"
@@ -5790,14 +5790,14 @@
 	(footprint "RF_Module:ESP32-S3-WROOM-1"
 		(layer "F.Cu")
 		(uuid "60852ebb-d6c2-46c0-af0a-7c645ae9c8f4")
-		(at 109.25 46.76)
+		(at 109.1 46.76)
 		(descr "2.4 GHz Wi-Fi and Bluetooth module  https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf")
 		(tags "2.4 GHz Wi-Fi and Bluetooth module")
 		(property "Reference" "U1"
 			(at -10.5 11.4 90)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "0a29715e-2cd4-4460-a65d-9cf04cc23461")
+			(uuid "facf2f25-b376-47bb-8243-9064e48e859c")
 			(effects
 				(font
 					(size 1 1)
@@ -5809,7 +5809,7 @@
 			(at 0 14.6 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "cc6dc484-f349-4abb-816e-bd1ffa6220d6")
+			(uuid "8271c526-a941-4b8a-8b6e-3f08b838534d")
 			(effects
 				(font
 					(size 1 1)
@@ -5822,7 +5822,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e4bdf3c4-59bc-4f0d-82bc-d2b027bc9e7d")
+			(uuid "8192406a-69a8-41bc-bd54-c06fc5c31e78")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5835,7 +5835,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "59c5c84e-896d-439f-9005-d0adc5e3a473")
+			(uuid "80cb0ddb-0945-414c-ad73-a7f24c903462")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6711,7 +6711,7 @@
 			)
 			(polygon
 				(pts
-					(xy 85.25 40.01) (xy 133.25 40.01) (xy 133.25 19.01) (xy 85.25 19.01)
+					(xy 85.1 40.01) (xy 133.1 40.01) (xy 133.1 19.01) (xy 85.1 19.01)
 				)
 			)
 		)
@@ -8583,11 +8583,11 @@
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "7c150a43-c47e-456f-b8b3-53973a4fec78")
-		(at 89.797039 86.319594 90)
+		(at 90 86.319594 90)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C5"
-			(at 0.508009 12.676916 90)
+			(at -0.180406 -1.5 90)
 			(layer "F.SilkS")
 			(uuid "b7a501ec-58c3-4c44-a6ae-88585f0daa5c")
 			(effects
@@ -11521,7 +11521,7 @@
 	(footprint "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
 		(layer "F.Cu")
 		(uuid "8fa485ec-05d9-458e-b3e5-0dea94ef33d9")
-		(at 91.331746 71.584129)
+		(at 91.3 71.621183)
 		(descr "SMD Solder 3-pad Jumper, 1x1.5mm rounded Pads, 0.3mm gap, open")
 		(tags "solder jumper open")
 		(property "Reference" "JP2"
@@ -13006,13 +13006,13 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "9ec4d6dc-586e-45da-b2d3-6295cba67994")
-		(at 90.637566 79.720583 180)
+		(at 90.837566 79.720583 180)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C17"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
-			(uuid "bb09e6c2-9e92-46e1-afdf-dee1c3b1c76a")
+			(uuid "701b3447-e5d7-4667-8136-c2404586577d")
 			(effects
 				(font
 					(size 1 1)
@@ -13023,7 +13023,7 @@
 		(property "Value" "22u"
 			(at 0 1.68 0)
 			(layer "F.Fab")
-			(uuid "ac8e3cd4-6f26-485f-87e6-9733ff73a291")
+			(uuid "d2132e3f-9847-466d-b116-652566b6d92e")
 			(effects
 				(font
 					(size 1 1)
@@ -13035,7 +13035,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "12bee879-1591-4d2d-99da-f0fa8e70922e")
+			(uuid "71da3783-c87c-4d0d-b076-2f3badd7bf9d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13046,7 +13046,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9ff72b4c-f108-43da-b91b-ca49dcb1e55a")
+			(uuid "7375079b-638b-4c2e-a5d2-0a2d9fe0fbd1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15831,7 +15831,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "be233de1-cac0-4da7-900a-35c4d1e87642")
-		(at 98.5 42.05 90)
+		(at 98.343533 42.05 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C2"
@@ -18015,7 +18015,7 @@
 	(footprint "HVS:RNM0015A"
 		(layer "F.Cu")
 		(uuid "dda4bfec-06a6-47d4-83cb-a6126513eec2")
-		(at 94.391916 78.991991 -90)
+		(at 94.6 78.991991 -90)
 		(tags "TPS63070RNMR ")
 		(property "Reference" "U9"
 			(at 0 0 270)
