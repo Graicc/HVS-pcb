@@ -2104,7 +2104,7 @@
 			(uuid "9bc2692d-a603-4b23-90b2-338c2e22eeb9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_WS2812B-2020_PLCC4_2.0x2.0mm.step"
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/WS2812B-2020.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3286,11 +3286,11 @@
 			(layer "F.Fab")
 			(uuid "e3de78de-2930-4b0a-a3ce-4d824bce7a5f")
 		)
-		(fp_text user "Designator9"
-			(at -1.3462 -3.194 180)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 180)
 			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "a06311a2-2426-4340-86e6-2048801c7365")
+			(layer "F.Fab")
+			(uuid "3ef34be6-cbb1-4ecc-a111-7cc4eaad12de")
 			(effects
 				(font
 					(size 1 1)
@@ -3298,11 +3298,11 @@
 				)
 			)
 		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+		(fp_text user "Designator9"
+			(at -1.3462 -3.194 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "3ef34be6-cbb1-4ecc-a111-7cc4eaad12de")
+			(uuid "a06311a2-2426-4340-86e6-2048801c7365")
 			(effects
 				(font
 					(size 1 1)
@@ -3446,6 +3446,17 @@
 			(uuid "84d09bdc-d7ed-4af1-ad9b-50da0335e766")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/RNM0015A.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -5039,7 +5050,7 @@
 			(uuid "89df3649-12a9-4d14-8e4e-e84226e694fd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/DPY0002A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5842,7 +5853,7 @@
 			(uuid "ff8e2b8a-4ce7-4b14-8ecc-078893d0233f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/DPY0002A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7113,7 +7124,7 @@
 			(uuid "4d928f2a-b58e-4e0e-917d-d1710900ef41")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_0402_1005Metric.step"
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/DPY0002A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7653,7 +7664,7 @@
 			(uuid "dbd7d8b2-1f3e-4668-9364-afe63ec2c084")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_WS2812B-2020_PLCC4_2.0x2.0mm.step"
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/WS2812B-2020.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9466,7 +9477,7 @@
 			(uuid "2a81e676-7578-4012-987f-6321ebda9d0c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/RF_GPS.3dshapes/ublox_NEO.step"
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/ublox_NEO-F9P.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14575,7 +14586,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${WE_3DMODEL_DIR}/Inductor_SMD_Wurth.3dshapes/L_Wurth_WE-MAPI-4020.wrl"
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/L_Wurth_WE-MAPI-4020.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15570,7 +15581,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${WE_3DMODEL_DIR}/Inductor_SMD_Wurth.3dshapes/L_Wurth_WE-MAPI-4020.wrl"
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/L_Wurth_WE-MAPI-4020.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17912,7 +17923,7 @@
 			(uuid "df067057-2b0e-4f8b-aa2e-d25dcdfbef94")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_WS2812B-2020_PLCC4_2.0x2.0mm.step"
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/WS2812B-2020.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18620,11 +18631,11 @@
 			(layer "F.Fab")
 			(uuid "3e241853-194f-4489-a0b3-ef1b0453e0a3")
 		)
-		(fp_text user "Designator9"
-			(at -1.3462 -2.794 270)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 270)
 			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "9b41b3ff-d184-40a5-9843-7f83ed1fc248")
+			(layer "F.Fab")
+			(uuid "2bc44be3-64ca-452b-9e6b-3c3b59d5cdb1")
 			(effects
 				(font
 					(size 1 1)
@@ -18632,11 +18643,11 @@
 				)
 			)
 		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+		(fp_text user "Designator9"
+			(at -0.491991 -2.794 270)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "2bc44be3-64ca-452b-9e6b-3c3b59d5cdb1")
+			(uuid "9b41b3ff-d184-40a5-9843-7f83ed1fc248")
 			(effects
 				(font
 					(size 1 1)
@@ -18780,6 +18791,17 @@
 			(uuid "58714696-8c51-4532-ae56-83946ea0633d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/RNM0015A.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -23154,15 +23176,15 @@
 			(uuid "474a71a2-cf28-4ad9-a70c-005c1369aa8f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Buzzer_Beeper.3dshapes/Buzzer_CUI_CPT-9019S-SMT.step"
+		(model "${KIPRJMOD}/../HVS-Library/3dmodels/CPT-9019A-SMT.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.99 0 0.99)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 0 90)
 			)
 		)
 	)
@@ -23623,7 +23645,7 @@
 			(uuid "e5434e55-0079-4122-8fd9-aa8fb55e1855")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSSOP-20_4.4x6.5mm_P0.65mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23744,6 +23766,77 @@
 		(uuid "d36a48fa-a973-4a36-9e53-0bf8605f0fa8")
 	)
 	(gr_line
+		(start 111.12026 77.444609)
+		(end 111.62026 77.444609)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1af2db1a-d5a5-4b6b-b8b1-97940ccae86c")
+	)
+	(gr_line
+		(start 111.122532 82.514415)
+		(end 111.622532 82.514415)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "dff3d870-80c4-4245-8f05-4c60bdeb1d4f")
+	)
+	(gr_rect
+		(start 111.345664 71.195395)
+		(end 118.265116 72.355845)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "5a7841c9-f0fb-4f55-801f-7f432852ec88")
+	)
+	(gr_line
+		(start 111.37026 77.694609)
+		(end 111.37026 77.194609)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e3115f29-071b-46cc-8b08-d97e46b35463")
+	)
+	(gr_line
+		(start 111.372532 82.764415)
+		(end 111.372532 82.264415)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0f7df3cf-a7eb-43f1-890b-ec90ac8b2a12")
+	)
+	(gr_line
+		(start 111.375111 74.996634)
+		(end 111.375111 74.496634)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8e80e1eb-710e-4f97-9e5e-4e8f34a18218")
+	)
+	(gr_line
+		(start 111.403942 80.251093)
+		(end 111.403942 79.751093)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "36bc14eb-3df7-4f50-9e42-342a2feb5dc3")
+	)
+	(gr_line
 		(start 89 43.5)
 		(end 89 105.5)
 		(stroke
@@ -23815,6 +23908,42 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "600968de-da0c-4681-881f-7bf7bdf1ace5")
+	)
+	(gr_text "-  +  S"
+		(at 111.929493 72.247728 0)
+		(layer "F.SilkS")
+		(uuid "459e4b7c-c169-47d6-be44-662aed70cdb3")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B"
+		(at 111.584136 81.586801 90)
+		(layer "F.SilkS")
+		(uuid "0148c2ae-c09b-45b2-99bd-2cb3e0bad667")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "A"
+		(at 111.591344 76.130525 90)
+		(layer "F.SilkS")
+		(uuid "3a3a59fa-6161-4c80-81a2-660fa96a636d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
 	)
 	(segment
 		(start 98.175 48)

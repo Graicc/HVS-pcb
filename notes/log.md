@@ -1,6 +1,6 @@
 # Log
 
-2026-12-21: "Finished" routing and theoretically could order the board now. need to do review and silkscreen
+2026-12-21: "Finished" routing and theoretically could order the board now. need to do review and silkscreen. oh still need to do the separate net for rf to keep the copper pour away
 
 2026-12-20: Locked in on most of the routing
 

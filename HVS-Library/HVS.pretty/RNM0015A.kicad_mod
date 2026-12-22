@@ -638,4 +638,15 @@
 		(uuid "6d773436-70f8-4bc2-be12-ce1a2740378a")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../HVS-Library/3dmodels/RNM0015A.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
