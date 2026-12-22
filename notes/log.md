@@ -1,5 +1,9 @@
 # Log
 
+2026-12-21: "Finished" routing and theoretically could order the board now. need to do review and silkscreen
+
+2026-12-20: Locked in on most of the routing
+
 2026-12-19: Added the 5v regulator and then was in design review mines for a while. But shouldtm be good to layout now
 
 2026-12-18: Realized I needed 1s-2s lipo support for the solid rocket version. Had to redo all of the power circuitry. Got it mostly done. Need to figure out 5v for servos on the solid rocket version.

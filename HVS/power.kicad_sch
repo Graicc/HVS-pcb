@@ -3961,7 +3961,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 69.85 59.6962 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4217,7 +4217,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2120.pdf"
 			(at 90.17 48.26 0)
 			(hide yes)
 			(show_name no)

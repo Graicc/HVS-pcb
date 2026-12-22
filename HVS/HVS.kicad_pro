@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 0.254,
+          "height": 0.6,
+          "width": 0.6
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -76,7 +76,36 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|118845000|62775000|006cf07b-d42e-4c4a-ba5f-034c20a15bb8|ab1ccaa2-06e0-4e4c-9e1a-3445eb05f08f",
+          "Deliberately overlapping"
+        ],
+        [
+          "courtyards_overlap|118845000|65315000|006cf07b-d42e-4c4a-ba5f-034c20a15bb8|67e3d974-26a5-4061-a001-c6ca82191824",
+          "Deliberately overlapping"
+        ],
+        [
+          "courtyards_overlap|118845000|67855000|67e3d974-26a5-4061-a001-c6ca82191824|e661f145-dd30-4374-9883-eb9c8d3ae5e9",
+          "Deliberately overlapping"
+        ],
+        [
+          "courtyards_overlap|88735000|66735000|8b93c2f7-4008-480c-a05a-0803d7821a50|accdfc23-faf5-489e-9e2c-6d5af759f149",
+          "Deliberately overlapping"
+        ],
+        [
+          "courtyards_overlap|93493689|70376183|26c20563-1b1c-4e48-9bf1-3a9bcd7dab6f|8fa485ec-05d9-458e-b3e5-0dea94ef33d9",
+          "Deliberately overlapping"
+        ],
+        [
+          "lib_footprint_mismatch|109100000|39610000|60852ebb-d6c2-46c0-af0a-7c645ae9c8f4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|116253000|87912500|8e069725-23c1-43af-99b3-fe4776983073|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -527,7 +556,7 @@
         "track_width": 0.127,
         "tuning_profile": "",
         "via_diameter": 0.5,
-        "via_drill": 0.3,
+        "via_drill": 0.254,
         "wire_width": 6
       }
     ],
