@@ -98,11 +98,19 @@
           "Deliberately overlapping"
         ],
         [
+          "lib_footprint_mismatch|103275000|85500000|0a2d535f-e8b3-4f0e-a8fb-407fba2ed054|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
           "lib_footprint_mismatch|109100000|39610000|60852ebb-d6c2-46c0-af0a-7c645ae9c8f4|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
           "lib_footprint_mismatch|116253000|87912500|8e069725-23c1-43af-99b3-fe4776983073|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|91300000|71621183|8fa485ec-05d9-458e-b3e5-0dea94ef33d9|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -720,7 +728,7 @@
         "uuid": "10e53bec-6dd1-463c-9e45-500dd0546281"
       }
     ],
-    "used_designators": "#FLG1-8,#PWR1-109,BZ1,C1-32,D1-6,H1-3,J1-7,JP1-3,L1-3,Q1,R1-41,SW1-2,TP1,U1-10",
+    "used_designators": "#FLG1-8,#PWR1-110,BZ1,C1-33,D1-6,H1-3,J1-7,JP1-3,L1-3,Q1,R1-41,SW1-2,TP1,U1-10",
     "variants": []
   },
   "sheets": [
