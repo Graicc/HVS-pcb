@@ -1,7 +1,7 @@
-- [ ] check that the esp32 footprint is good
-- [ ] VBUS/VBAT protection
+- [x] check that the esp32 footprint is good
+- [x] VBUS/VBAT protection
 - [x] swap neo-m8p for neo-f9p (same pinout in the ways I'm using)
-- [ ] GPS: ESD protection diode on RF 
+- [x] GPS: ESD protection diode on RF 
 - [x] LEDs: level shifter
 - [x] imu interrupt pin on mcu
 - [x] pwm pin for the edf

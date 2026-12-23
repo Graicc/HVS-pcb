@@ -1,5 +1,7 @@
 # Log
 
+2026-12-22: Actually finished! Still need to order but I got all the routing and the silkscreen done. minimal bom is like 180 but with attrition and tariffs and stuff it'll be like 250. plus boards and stencil and hopefully it'll come in under $300
+
 2026-12-21: "Finished" routing and theoretically could order the board now. need to do review and silkscreen. oh still need to do the separate net for rf to keep the copper pour away
 
 2026-12-20: Locked in on most of the routing
